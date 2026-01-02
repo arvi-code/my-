@@ -1,0 +1,1580 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arvi Glow & Shine | </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+      <style>
+     body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-image:  url('https://static.vecteezy.com/system/resources/thumbnails/037/246/742/small/ai-generated-make-up-products-advertisment-background-with-copy-space-free-photo.jpg');
+    }
+       /* 🌸 Premium Beauty Navbar Styling */
+.navbar {
+  background: linear-gradient( #efd7de, #daf2f6);
+  padding: 1rem 2rem;
+  transition: all 0.4s ease-in-out;
+  box-shadow: 0 0 0 rgba(0,0,0,0); /* no shadow initially */
+}
+
+/* 🌟 Sticky Glow + Shadow When Scrolling */
+.navbar.scrolled {
+  background: linear-gradient(90deg, #ffdde8, #d8f5f9);
+  box-shadow: 0 4px 20px rgba(255, 105, 180, 0.4);
+  backdrop-filter: blur(6px);
+  transform: translateY(0);
+}
+
+/* 🌺 Logo Glow */
+.navbar-brand img {
+  height: 55px;
+  width: 55px;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(255, 105, 180, 0.6);
+  transition: 0.3s ease-in-out;
+}
+.navbar-brand img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 18px rgba(255, 105, 180, 1);
+}
+
+/* 💖 Brand Text */
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #d30972 !important;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* 🌈 Nav Links */
+.nav-link {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #7a004c !important;
+  position: relative;
+  padding: 8px 12px;
+  transition: 0.3s ease-in-out;
+}
+
+/* ✨ Hover Shine Effect */
+.nav-link:hover {
+  color: #ff0077 !important;
+  transform: scale(1.05);
+}
+
+/* Underline animation */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #ff4fa2, #ff83c3);
+  transition: width 0.3s;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* 🍬 Mobile Toggler Icon */
+.navbar-toggler {
+  border-color: #ff7eb3;
+  box-shadow: 0 0 6px rgba(255, 126, 179, 0.7);
+}
+.navbar-toggler-icon {
+  filter: drop-shadow(0 0 4px #ff7eb3);
+}
+
+/* 🔥 Smooth Fade-in Animation on Load */
+.navbar {
+  animation: fadeInDown 0.8s ease-out;
+}
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280,0,0,0.7%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+    /* 🌷 Hero Section */
+    .hero {
+      position: relative;
+      height: 100vh;
+      background-image: url('https://i.pinimg.com/originals/fd/e1/ed/fde1eda4754e514a10f7475434f5cbeb.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 192, 203, 0.55);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: black;
+      padding: 20px;
+      animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .hero-content p {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+    }
+
+    .btn-hero {
+      background: linear-gradient(135deg, #ff69b4, #ff1493);
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 35px;
+      font-weight: 600;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+    }
+
+    .btn-hero:hover {
+      transform: scale(1.07);
+      background: linear-gradient(135deg, #ff1493, #ff69b4);
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* 💅 Big Modal Styling */
+    .modal-content {
+      border-radius: 20px;
+      border: none;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    }
+
+    .modal-body {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 0;
+    }
+
+    .form-section {
+      flex: 1;
+      padding: 40px;
+      background: linear-gradient(180deg, #fff, #ffe6f0);
+    }
+
+    .image-section {
+      flex: 1;
+      background: url(' https://media.istockphoto.com/id/810509372/photo/happy-receptionist-making-an-appointment-over-telephone-in-beauty-salon.jpg?s=612x612&w=0&k=20&c=YPGQ1uWs2B2uKEUyiO3TEgAkGsJkHBAXrIXzNDzJDN0=') center/cover no-repeat;
+      min-height: 500px;
+      position: relative;
+    }
+
+    .image-section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 182, 193, 0.3);
+    }
+
+    .form-label {
+      font-weight: 500;
+      color: #b03060;
+    }
+
+    .form-control, .form-select, textarea {
+      border-radius: 12px;
+      border: 1px solid #ffd6e1;
+      padding: 12px;
+      transition: 0.3s;
+      background-color: #fff;
+    }
+
+    .form-control:focus, .form-select:focus, textarea:focus {
+      border-color: #ff69b4;
+      box-shadow: 0 0 10px rgba(255,105,180,0.25);
+    }
+
+    .btn-submit {
+      background: linear-gradient(135deg, #ff69b4, #ff1493);
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 12px;
+      font-weight: 600;
+      width: 100%;
+      transition: 0.3s;
+    }
+
+    .btn-submit:hover {
+      transform: scale(1.04);
+      background: linear-gradient(135deg, #ff1493, #ff69b4);
+      box-shadow: 0 6px 15px rgba(255,105,180,0.4);
+    }
+
+    @media (max-width: 992px) {
+      .image-section {
+        display: none;
+      }
+    }
+/*hero end*/
+     /* 🌸 About Section */
+    .about-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100vh;
+      padding: 0;
+      background-color: #ffe6f0;
+      overflow: hidden;
+    }
+
+    .about-content {
+      flex: 1;
+      max-width: 50%;
+      padding: 60px;
+    }
+
+    .about-content h2 {
+      color: #d86b8a;
+      font-weight: 700;
+      margin-bottom: 20px;
+      font-size: 36px;
+    }
+
+    .about-content p {
+      color: black;
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.8;
+    }
+
+    .about-image {
+      flex: 1;
+      max-width: 50%;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .about-image img:hover {
+      transform: scale(1.05);
+    }
+
+    /* 🌺 Responsive */
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column-reverse;
+        height: auto;
+      }
+
+      .about-content {
+        max-width: 100%;
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      .about-image {
+        max-width: 100%;
+        height: 350px;
+      }
+
+      .about-image img {
+        height: 100%;
+      }
+    }
+  /* 🌸 Services Section */
+.service-section {
+  padding: 70px 0;
+  animation: fadeIn 1s ease-in;
+  background-color: pink;
+}
+
+.section-title {
+  text-align: center;
+  font-weight: 700;
+  color: salmon;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+}
+
+.service-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  color: white;
+  font-weight: bold;
+  font-size: medium;
+  text-align: center;
+  transition: 0.4s ease;
+  cursor: pointer;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+  width: 400;
+  height: 300;
+}
+
+.service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--bg);
+  background-size: cover;
+  background-position: center;
+  filter: brightness(60%);
+  transition: 0.4s;
+}
+
+.service-card:hover::before {
+  filter: brightness(40%);
+  transform: scale(1.05);
+}
+
+.service-content {
+  position: relative;
+  z-index: 2;
+  padding: 60px 20px;
+  transition: transform 0.3s;
+}
+
+.service-card:hover .service-content {
+  transform: scale(1.05);
+}
+
+.service-card i {
+  font-size: 55px;
+  color: lightblue;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.service-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  justify-items: center;
+  padding: 30px;
+}
+
+.service-card:hover i {
+  color: #ffb6c1;
+  transform: scale(1.1);
+}
+
+.btn-back {
+  background-color: #d63384;
+  color: #fff;
+  border-radius: 25px;
+  border: none;
+  padding: 7px 18px;
+  transition: 0.3s;
+}
+
+.btn-back:hover {
+  background-color: #ff4da6;
+  transform: scale(1.05);
+}
+
+/* 💅 Subservices (inside each service) */
+.subservice-item {
+  background-color: lightseagreen;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px 0;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid transparent;
+}
+
+.subservice-item:hover {
+  background-color: #ffd1e3;
+  border-color: #ff6fb7;
+  transform: scale(1.02);
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: black;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.subservice-img {
+  max-height: 500px;
+  width: 500px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.subservice-img:hover {
+  transform: scale(1.03);
+}
+
+#subServiceTitle {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: black;
+}
+
+#detailDesc {
+  font-size: 1.8rem;
+  color: black;
+  line-height: 1.8;
+  font-weight: 700;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  text-align: center;
+}
+
+/* ✨ Animation for fade-in effect */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/*service end*/
+
+/* 🌸 Category Box start */
+ body{
+  background-color: pink;
+ }
+
+#product-section {
+  background-color:pink; /* full screen pink */
+  width: 100%;
+}
+
+.category-box {
+  background: #ffe4ec;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.category-box:hover {
+  background: #ffd6e8;
+  transform: scale(1.02);
+}
+
+.category-title {
+  color: #f7a8c8;
+  font-weight: 600;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.category-title i {
+  font-size: 1.4rem;
+  color: #eaa5c7;
+}
+/* 🌸 Category Box end*/
+
+/* 💆‍♀️ Sub-Product Card  start */
+.sub-product {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.sub-product:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.sub-product img {
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.sub-product .card-body {
+  padding: 15px;
+}
+
+.sub-product h6 {
+  font-weight: 600;
+  color: #d63384;
+}
+
+.sub-product p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.btn-buy {
+  background: #d63384;
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 15px;
+  font-size: 0.85rem;
+  transition: 0.3s;
+}
+
+.btn-buy:hover {
+  background: #c2185b;
+  color: #fff;
+}
+/* 💆‍♀️ Sub-Product Card  end */
+
+/* 🎥 Video Grid Layout  start*/
+ #video {
+  background-color:pink;
+  border-radius: 15px;
+  padding: 40px;
+}
+  
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  padding: 0 50px 60px;
+  justify-items: center;
+}
+
+.video-box {
+  background: #fff;
+  border: 4px solid #ffcce0;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  width: 100%;
+  max-width: 420px;
+}
+
+.video-box:hover {
+  transform: scale(1.03);
+}
+
+video {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 4px solid #ffb6c1;
+}
+
+/* Center the last row with 2 videos */
+.video-row-center {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+/* 📱 Responsive */
+@media (max-width: 992px) {
+  .video-grid { grid-template-columns: repeat(2, 1fr); }
+  video { height: 200px; }
+}
+
+@media (max-width: 600px) {
+  .video-grid { grid-template-columns: 1fr; }
+  video { height: 180px; }
+}
+/*video end*/
+
+/* 🎥 Video Grid Layout start */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  padding: 0 50px 60px;
+  justify-items: center;
+}
+
+.video-box {
+  background: #fff;
+  border: 4px solid #ffcce0;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  width: 100%;
+  max-width: 380px;
+}
+
+.video-box:hover {
+  transform: scale(1.03);
+}
+
+video {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 4px solid #ffb6c1;
+}
+
+/* Center the last row with 2 videos */
+.video-row-center {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+/* 📱 Responsive */
+@media (max-width: 992px) {
+  .video-grid { grid-template-columns: repeat(2, 1fr); }
+  video { height: 200px; }
+}
+
+@media (max-width: 600px) {
+  .video-grid { grid-template-columns: 1fr; }
+  video { height: 180px; }
+}
+/*viedo gellary end*/
+
+   /*employees automation*/
+     .background{
+       background-color: lightcoral;
+    }
+    .carousel-item img {
+      height: 80vh;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .carousel-caption {
+      background: red;
+      padding: 1rem;
+      border-radius: .5rem;
+    }
+ /*employees automation end*/
+ 
+/*employees information start*/
+ body {
+      background-color: #fff8f2;
+      font-family: 'Verdana', sans-serif;
+    }
+    .team-section {
+      text-align: center;
+      padding: 60px 0;
+    }
+    .team-section h1 {
+      color: #c45c89;
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+    .team-card {
+      background:lightblue;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .team-card:hover {
+      transform: translateY(-8px);
+    }
+    .team-card img {
+      border-radius: 20px 20px 0 0;
+      height: 300px;
+      object-fit: cover;
+    }
+    .team-info {
+      padding: 20px;
+    }
+    .team-info h4 {
+      color: #b34c7e;
+      margin-bottom: 5px;
+    }
+    .team-info p {
+      color: #666;
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+    .social-icons a {
+      color: #b34c7e;
+      margin: 0 8px;
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+    .social-icons a:hover {
+      color: #e26aa6;
+    }
+    /*employees information end*/
+    
+    /*gellary start*/
+     body { 
+      font-family: 'Poppins', sans-serif;
+      background: url('https://thumbs.dreamstime.com/b/assorted-pink-makeup-products-flowers-background-top-view-various-arranged-pastel-showcasing-feminine-beauty-related-369371502.jpg') no-repeat center center fixed;
+      background-size: cover;
+      margin: 0; 
+      padding: 50px 0;
+      text-align: center;
+    }
+
+    /* 🌸 Only rotate images inside this section */
+    #rotating-section .row img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 3px solid #f8c6d4;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      animation: spin 8s linear infinite;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #rotating-section .row img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 8px 20px rgba(216, 107, 138, 0.4);
+      animation-play-state: paused;
+    }
+
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    /*gellary end*/
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid">
+
+    <!-- Brand -->
+    <a class="navbar-brand" href="#">
+      <img src="https://img.freepik.com/premium-vector/letter-beauty-salon-logo-design_1024563-1.jpg" alt="Logo" style="height:50px;width:50px;border-radius:50%;">
+      Arvi Glow & Shine
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+     <!-- Menu -->
+<div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+  <ul class="navbar-nav">
+
+    <li class="nav-item">
+      <a class="nav-link" href="#home"><i class="bi bi-house-door"></i> Home</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#about"><i class="bi bi-person-heart"></i> About</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#services"><i class="bi bi-scissors"></i> Services</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#product"><i class="bi bi-bag-heart"></i> Product</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#video"><i class="bi bi-collection-play-fill"></i> Video</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#employee"><i class="bi bi-person-badge"></i> Employee</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#gallery"><i class="bi bi-images"></i> Gallery</a>
+    </li>
+
+    <li class="nav-item"><a class="nav-link" href="#contact"><i class="bi bi-envelope-heart"></i> Contact</a>
+    </li>
+  </ul>
+</div>
+</div>
+</nav>
+<!--navbar end-->
+
+<!-- 🌷 Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Glow With Confidence</h1>
+      <p>Your Beauty, Our Passion — Because You Deserve the Best!</p>
+      <button type="button" class="btn btn-hero" data-bs-toggle="modal" data-bs-target="#bookingModal">
+        <i class="bi bi-calendar-heart"></i> Book Appointment
+      </button>
+    </div>
+  </section>
+
+  <!-- 💕 Appointment Modal -->
+  <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content">
+        <div class="modal-body">
+          <!-- Left Side Image -->
+          <div class="image-section"></div>
+
+          <!-- Right Side Form -->
+          <div class="form-section">
+            <h3 class="text-center mb-4" style="color:#d81b60;"><i class="bi bi-stars"></i> Book Your Appointment</h3>
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label"><i class="bi bi-person-circle"></i> Full Name</label>
+                  <input type="text" class="form-control" placeholder="Enter your name" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="bi bi-envelope-fill"></i> Email</label>
+                  <input type="email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="bi bi-telephone-fill"></i> Phone</label>
+                  <input type="tel" class="form-control" placeholder="Enter phone number" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="bi bi-heart-fill"></i> Select Service</label>
+                  <select class="form-select" required>
+                    <option value="">Choose...</option>
+                    <option>💇 Haircut & Styling</option>
+                    <option>💆 Facial & Skin Care</option>
+                    <option>💍 Bridal Makeup</option>
+                    <option>💅 Spa & Massage</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="bi bi-calendar-event-fill"></i> Preferred Date</label>
+                  <input type="date" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="bi bi-clock-fill"></i> Preferred Time</label>
+                  <input type="time" class="form-control" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label"><i class="bi bi-chat-heart-fill"></i> Special Request</label>
+                  <textarea class="form-control" rows="3" placeholder="Any special request..."></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-submit mt-3"><i class="bi bi-check2-circle"></i> Confirm Appointment</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<!--hero section end-->
+
+<!-- 🌸 ABOUT US SECTION START -->
+  <section id="about" class="about-section">
+    <div class="about-content">
+      <h2>About Us</h2>
+      <p>
+        Welcome to <strong>Glow & Grace Beauty Parlour</strong> — where beauty meets elegance!  
+        Our expert team is dedicated to enhancing your natural charm with professional care, premium products, and personalized attention.  
+        From luxurious facials to stylish makeovers, we provide a relaxing experience designed to make you look and feel your absolute best.
+      </p>
+      <p>
+        Visit us today and discover why our clients love coming back for the ultimate glow-up experience. 🌷
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="https://www.shutterstock.com/image-photo/view-inside-modern-salon-showing-600nw-1835221933.jpg" alt="Beauty Parlour">
+    </div>
+  </section>
+  <!-- 🌸 ABOUT US SECTION END -->
+
+  <!--services start-->
+<body>
+<section class="service-section" id="services">
+  <div class="container">
+    <h2 class="section-title">💖 Our Beauty Services 💖</h2>
+
+    <!-- 🌸 Main Services -->
+    <div id="mainServices" class="row g-4 justify-content-center">
+      
+      <div class="col-md-3">
+        <div class="service-card" style="--bg: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp4Cn2URbQwNQqgG_JomTFbf_yM3qalHPQKQ&s');" onclick="showSubservices('haircut')">
+          <div class="service-content">
+            <i class="bi bi-scissors"></i>
+            <h5>Haircut & Styling</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="service-card" style="--bg: url(' https://www.nykaa.com/beauty-blog/wp-content/uploads/2024/06/hair-color-shades-16.jpg');" onclick="showSubservices('coloring')">
+          <div class="service-content">
+            <i class="bi bi-palette"></i>
+            <h5>Hair Coloring</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="service-card" style="--bg: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg3ZZRduHheadA1g5zDPcIfMKfX5VvWQRrCQ&s');" onclick="showSubservices('facial')">
+          <div class="service-content">
+            <i class="bi bi-brightness-alt-high"></i>
+            <h5>Facial & Clean-up</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="service-card" style="--bg: url(' https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvFYeRCFTovZdfI0edTYOtASWCUfDAMYXB3g&s');" onclick="showSubservices('makeup')">
+          <div class="service-content">
+            <i class="bi bi-brush"></i>
+            <h5>Makeup</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="service-card" style="--bg: url('https://prityskincare.co.uk/wp-content/uploads/2025/01/Benefits-of-Threading-or-Waxing-for-Eyebrows-770x428.webp ');" onclick="showSubservices('waxing')">
+          <div class="service-content">
+            <i class="bi bi-flower1"></i>
+            <h5>Waxing & Threading</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="service-card" style="--bg: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn312X1AXpFCvQ3W3T0TtAi1zR9S2xyGxhmg&s');" onclick="showSubservices('manicure')">
+          <div class="service-content">
+            <i class="bi bi-heart"></i>
+            <h5>Manicure & Pedicure</h5>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-3">
+        <div class="service-card" style="--bg: url(' https://i.pinimg.com/736x/92/e3/5f/92e35fa155ab573064aab5175eadc1dd.jpg');" onclick="showSubservices('bridal')">
+          <div class="service-content">
+            <i class="bi bi-stars"></i>
+            <h5>Bridal Packages</h5>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 🌺 Sub Services  start-->
+    <div id="subServiceSection" class="d-none">
+      <button class="btn-back mb-3" onclick="backToMain()"><i class="bi bi-arrow-left"></i> Back</button>
+      <h4 class="text-center mb-4 text-pink" id="subServiceTitle"></h4>
+      <div class="row" id="subServiceList"></div>
+    </div>
+
+    <!-- 🌼 Sub Service Details -->
+    <div id="subServiceDetail" class="d-none text-center mt-4">
+      <button class="btn-back mb-3" onclick="backToSubservice()"><i class="bi bi-arrow-left"></i> Back</button>
+      <h4 id="detailTitle"></h4>
+      <img id="detailImage" class="img-fluid subservice-img my-3" alt="subservice image">
+      <p id="detailDesc" class="px-3"></p>
+    </div>
+
+  </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const subServices = {
+    haircut: {
+      title: "Haircut & Styling",
+      items: [
+        { name: "Layer Cut", img: " https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS85PSFDEDbVNylhWthHunc3lpkQOdCdUTGew&s", desc: "Add bounce and shape with modern layers." },
+        { name: "curle Cut", img: " https://i.pinimg.com/564x/93/37/0f/93370f35376f9b0256a705d04066a783.jpg", desc: "Classic or asymmetrical, perfect for every face shape." },
+        { name: "Keratin Treatment", img: " https://media.post.rvohealth.io/wp-content/uploads/2021/12/keratin-treatment-732x549-thumbnail.jpg", desc: "Smooth and shiny hair with our keratin therapy." }
+      ]
+    },
+    coloring: {
+      title: "Hair Coloring",
+      items: [
+        { name: "Global Color", img: " https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp5dQMyKWvweAuoBrqfy97R-s0Jo6m81JRqw&s", desc: "Refresh your entire look with premium shades." },
+        { name: "Highlights", img: " https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgo0mtPmOPxL1QJVGggBZuhrAISKsCyIrKvg&s", desc: "Add brightness and dimension." },
+        { name: "Balayage", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUy4xRPZQLP5blzpLi9KLy3AaYyOjleEbCAQ&s ", desc: "Soft, natural sun-kissed color transitions." }
+      ]
+    },
+    facial: {
+      title: "Facial & Clean-up",
+      items: [
+        { name: "Fruit Facial", img: " https://cdn.dotpe.in/longtail/store-items/4275171/RgKPbED7.jpeg", desc: "Nourish and glow with fruit-based therapy." },
+        { name: "Gold Facial",  img: " https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFP67gGXfElRD3m3Sn72EiB2K1aGeHaGddJA&s", desc: "Luxurious gold dust radiance facial." }, 
+        { name: "Dimond Facial", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN0Pboyt2bc0bkFKJ3G6VJnhkqH5YVw7D5sg&s", desc: "To give glowing,youthful, and radiant skin."}
+      ]
+    },
+    makeup: {
+      title: "Makeup",
+      items: [
+        { name: "Party Makeup", img: " https://i.pinimg.com/736x/ac/65/0a/ac650acce5cdef7ea8368fee935deee6.jpg", desc: "Look stunning for any occasion." },
+        { name: "Bridal Makeup", img: " https://www.shaadibaraati.com/blog-image/9c367e929da9b59a8ac8a71ca710d94f.jpg", desc: "Customized bridal looks with luxury products." },
+        { name: "HD Makeup", img: " https://hdmakeover.com/wp-content/uploads/2025/07/hd-bridal-makeup.webp", desc: "Flawless finish perfect for photoshoots." }
+      ]
+    },
+    waxing: {
+      title: "Waxing & Threading",
+      items: [
+        { name: "Facial Threading", img: " https://www.hushla.net/wp-content/uploads/2024/05/PDO-Thread-lift-Los-Angeles.jpg", desc: " It is chemical-free, precise, and suitable for sensitive skin." },
+        { name: "Eyebrow Threading", img: " https://waxingqueen.com.au/wp-content/uploads/2022/05/blog2.jpg", desc: "Perfectly shaped brows every time." },
+        { name: " Waxing", img: " https://t4.ftcdn.net/jpg/02/30/51/39/360_F_230513987_3kijqNcCty0O1fuVUww7MZozSHlJXOcQ.jpg", desc: " Removes hair from the roots using wax." }
+      ]
+    },
+    manicure: {
+      title: "Manicure & Pedicure",
+      items: [
+        { name: "Classic Manicure", img: " https://as1.ftcdn.net/jpg/03/24/15/84/1000_F_324158490_78WIRBem52xNmkK2vOGQDJ8cA5zcJrMG.jpg", desc: "Clean and polish your hands beautifully." },
+        { name: "Spa Pedicure", img: "https://img.freepik.com/free-photo/spa-treatment-product-female-feet-hand-spa_1150-37700.jpg?semt=ais_hybrid&w=740&q=80 ", desc: "Relaxing foot soak & massage." },
+        { name: "Gel Polish", img: "https://ilovemypolish.com/cdn/shop/collections/glitter.webp?v=1660148491", desc: "Long-lasting shine for nails." }
+      ]
+    },
+    mehandi: {
+      title: "Mehandi",
+      items: [
+        { name: "bridal", img: "https://cutiedp.com/wp-content/uploads/2025/09/dulhan-mehndi-bridal-stylish-full-hand-mehndi-design-631x1024.webp ",desc: "Intricate full-hand and feet designs that tell your love story." },
+        { name: "Arabic Mehandi", img: " https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZcoFoHvWzpWf7j8rflUfmB6ee4JiCCVlaiQ&s", desc: "Elegant floral and vine patterns with bold outlines." },
+        { name: "Rajasthani Mehandi", img: " https://cdn1.zeenews.india.com/prod/zee-rajasthan/images/2025/20250721/image-1753081997506.jpg", desc: " Traditional motifs with peacocks and mandala details." },
+        { name: "Indo-Western Mehandi", img: "https://mehndidesignes.com/wp-content/uploads/2023/11/1-11.jpg ", desc: " A fusion of modern and ethnic patterns." },
+        { name: "Tattoo Style Mehandi", img: " https://i.ytimg.com/vi/2ZQd_wCaLII/maxresdefault.jpg", desc: " Minimalistic and trendy designs for casual wear.." }
+      ]
+    },
+    bridal: {
+      title: "Bridal Packages",
+      items: [
+        { name: "Pre-Wedding Glow", img: "https://garekarsmdskinclinic.com/wp-content/uploads/2024/06/Get-gorgeous-pre-bridal-glow.jpg", desc: "Complete care before the big day." },
+        { name: "Bridal Day Package", img: "https://imgcdn.bookmywed.in/UploadImages/resource/cfd2044b-8596-442a-93f5-f637d086cdcb.jpg", desc: "Makeup, hair & draping included." },
+        { name: "Post-Wedding Spa", img: "  https://wp-admin.firstlook.fashion/wp-content/uploads/2025/06/Ask-the-Dermat-Post-Wedding-Skin-Woes-Feature-image.jpg", desc: "Relaxation & rejuvenation for new brides." }
+      ]
+    }
+  };
+  function showSubservices(serviceKey) {
+    document.getElementById("mainServices").classList.add("d-none");
+    document.getElementById("subServiceSection").classList.remove("d-none");
+    const section = subServices[serviceKey];
+    document.getElementById("subServiceTitle").innerText = section.title;
+    const list = document.getElementById("subServiceList");
+    list.innerHTML = "";
+    section.items.forEach((item, i) => {
+      list.innerHTML += `
+        <div class="col-md-4">
+          <div class="subservice-item" onclick="showDetail('${serviceKey}', ${i})">
+            <h6>${item.name}</h6>
+          </div>
+        </div>`;
+    });
+  }
+
+  function showDetail(serviceKey, index) {
+    const item = subServices[serviceKey].items[index];
+    document.getElementById("subServiceSection").classList.add("d-none");
+    document.getElementById("subServiceDetail").classList.remove("d-none");
+    document.getElementById("detailTitle").innerText = item.name;
+    document.getElementById("detailImage").src = item.img;
+    document.getElementById("detailDesc").innerText = item.desc;
+  }
+
+  function backToMain() {
+    document.getElementById("subServiceSection").classList.add("d-none");
+    document.getElementById("mainServices").classList.remove("d-none");
+  }
+
+  function backToSubservice() {
+    document.getElementById("subServiceDetail").classList.add("d-none");
+    document.getElementById("subServiceSection").classList.remove("d-none");
+  }
+</script>
+<!--sub service end-->
+<!--Product-->
+<section class="product-section" id="product"></section>
+ <!-- 💅 Product Section -->
+  <section id="products" style="background-color:pink; padding:50px 0; text-align:center;">
+    <h1 style="color:#e42d61; font-weight:600;">Our Beauty Products</h1>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; margin-top:30px;">
+
+      <!-- 🌸 Product 1 -->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src=" A.png" alt="Lipstick Set" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;"> Earring</h4>
+        <a href=" https://amzn.in/d/4LTqAi9 " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 2 -->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="1.jpg" alt="Face Cream" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;"> Hair Straightener Brush</h4>
+        <a href="  https://amzn.in/d/43DyaOj " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 3 -->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="41kFPgepXOL._SX342_SY445_QL70_FMwebp_.jpg " alt="Hair Serum" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;"> Liquid Lipstick</h4>
+        <a href="   https://amzn.in/d/80HrYvs  " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 4 -->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="25.png " alt="Face Cream" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;">Laneige Lip Sleeping Mask </h4>
+        <a href=" https://amzn.in/d/9ywRZmx  " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 5-->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="dove.png " alt="Hair Serum" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;"> Dove Relaxing Shea Butter Body Wash </h4>
+        <a href="  https://amzn.in/d/1modqYr " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 6-->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="sun cream.png " alt="Lipstick Set" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;"> Suncream</h4>
+        <a href="   https://amzn.in/d/iCmSYge  " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 7-->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="mosri.png " alt="Face Cream" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;"> Advanced Snail 96 Mucin Power Essence</h4>
+        <a href=" https://amzn.in/d/3HWrsHE " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 8 -->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="kit.png " alt="Hair Serum" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;"> Makeup kit</h4>
+        <a href=" https://amzn.in/d/gKcugWr " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+       <!-- 🌸 Product 9-->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="box.png " alt="Lipstick Set" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;">Makeup Box</h4>
+        <a href=" https://amzn.in/d/fZma4fk  " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 10-->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="51G+CJkiLUL._SX522_ - Copy (2).jpg " alt="Face Cream" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;">CC Cream</h4>
+        <a href= " https://amzn.in/d/jkcA8TT" target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 13 -->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src=" 41ZFkVT9meL._SY300_SX300_QL70_FMwebp_.webp" alt="Hair Serum" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;">  Matte Eyeshadow Palette </h4>
+        <a href=" https://amzn.in/d/4rvat7u " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+         
+<!-- 🌸 Product 12-->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="image.png " alt="Lipstick Set" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;"> Kérastase Curl Manifesto Shampoo for Curly, Wavy Hair </h4>
+        <a href=" https://amzn.in/d/iX28Aes  " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 13-->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src="51B21iplyxL._SX522_.jpg" alt="Face Cream" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;"> Kérastase Première Shampoo</h4>
+        <a href=" https://amzn.in/d/cjj77iF " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+      <!-- 🌸 Product 14-->
+      <div style="background:#fff; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1); width:250px; padding:15px;">
+        <img src=" 2.jpg" alt="Hair Serum" style="width:100%; border-radius:10px;">
+        <h4 style="color:#333; margin:10px 0;">Hair Shine Serum</h4>
+        <a href=" https://amzn.in/d/d6DYoXl " target="_blank" 
+           style="background-color:#d86b8a; color:white; padding:10px 20px; border-radius:25px; text-decoration:none; display:inline-block;">
+           Buy Now
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+ 
+
+   <!--videos-->
+   <section id="video" class="video-section" style="padding:60px 0; background-color:pink; text-align:center;"> 
+
+     <!-- 🎬 1st Row (3 videos) -->
+  <div class="video-grid">
+    <div class="video-box"><video autoplay muted loop controls><source src="VID-20251031-WA0008.mp4 " type="video/mp4"></video></div>
+    <div class="video-box"><video autoplay muted loop controls><source src="VID-20251031-WA0007.mp4" type="video/mp4"></video></div>
+    <div class="video-box"><video autoplay muted loop controls><source src="VID-20251031-WA0009.mp4" type="video/mp4"></video></div>
+  </div>
+
+  <!-- 🎬 2nd Row (3 videos) -->
+  <div class="video-grid">
+    <div class="video-box"><video autoplay muted loop controls><source src="VID-20251031-WA0006.mp4" type="video/mp4"></video></div>
+    <div class="video-box"><video autoplay muted loop controls><source src=" nails.mp4" type="video/mp4"></video></div>
+    <div class="video-box"><video autoplay muted loop controls><source src="cccc.mp4" type="video/mp4"></video></div>
+  </div>
+
+  <!-- 🎬 3rd Row (2 videos, centered) -->
+  <div class="video-row-center">
+    <div class="video-box"><video autoplay muted loop controls><source src="face.mp4  " type="video/mp4"></video></div>
+    <div class="video-box"><video autoplay muted loop controls><source src="VID-20251031-WA0003.mp4" type="video/mp4"></video></div>
+  </div>
+
+
+  <!--employees automation-->
+  <section id="employee" class="employee"> 
+      <div id="photoGallery" class="carousel slide carousel-fade mt-4" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#photoGallery" data-bs-slide-to="0" class="active" aria-current="true"></button>
+    <button type="button" data-bs-target="#photoGallery" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#photoGallery" data-bs-slide-to="2"></button>
+    <button type="button" data-bs-target="#photoGallery" data-bs-slide-to="3"></button>
+    <button type="button" data-bs-target="#photoGallery" data-bs-slide-to="4"></button>
+    <button type="button" data-bs-target="#photoGallery" data-bs-slide-to="5"></button>
+    <button type="button" data-bs-target="#photoGallery" data-bs-slide-to="6"></button>
+  </div>
+
+
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="3000">
+       <img src="https://www.shutterstock.com/image-photo/smiling-small-beauty-salon-owner-600nw-2059364630.jpg">
+      <div class="carousel-caption">
+      </div>
+    </div>
+
+    <div class="carousel-item" data-bs-interval="3000">
+           <img src="https://www.shutterstock.com/image-photo/portrait-female-stylist-business-owner-600nw-1866584908.jpg">
+      <div class="carousel-caption">
+      </div>
+    </div>
+
+    <div class="carousel-item" data-bs-interval="3000">
+            <img src="https://media.gttyimages.com/id/1806127775/photo/portrait-of-female-hairdresser-at-the-salon-holding-hairdressing-scissor.jpg?s=612x612&w=gi&k=20&c=9pPdq-8pgkuBGbfWDKkSUboh1OyJ2B-fB17xhsE3c5s=">
+      <div class="carousel-caption">
+      </div>
+    </div>
+
+    <div class="carousel-item" data-bs-interval="3000">
+             <img src="https://t3.ftcdn.net/jpg/01/65/66/42/360_F_165664257_96zfXVL5T4KD5FLVKZL8h5jsTB4794R8.jpg">
+      <div class="carousel-caption">
+      </div>
+    </div>
+
+    <div class="carousel-item" data-bs-interval="3000">
+       <img src="https://media.istockphoto.com/id/681334276/photo/makeup-artist-hairstylist-and-model-in-beauty-studio.jpg?s=612x612&w=0&k=20&c=-LI8E480KUHz7TG4yqNXcDRkR-9Ci3maH9GP5xbx-1g=">
+      <div class="carousel-caption">
+      </div>
+    </div>
+
+    <div class="carousel-item" data-bs-interval="3000">
+       <img src=" https://www.biogen.com/content/dam/corporate/international/global/en-US/images/careers/india-careers/header-india-careers.jpg">
+      <div class="carousel-caption">
+      </div>
+    </div>
+
+    <div class="carousel-item" data-bs-interval="3000">
+       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0QMxzD4En-1xS-I_JdQjAk_-YtytgX9TNIQ&s">
+      </div>
+    </div>
+  </div>
+
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#photoGallery" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#photoGallery" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+ <!--end-->
+  
+<!--employees information-->
+   <!-- 🌸 Employee Section -->
+<section class="team-section">
+  <div class="container">
+    <h1>💇‍♀ Our Professional Team 💄</h1>
+    <div class="row g-4 justify-content-center">
+
+      <!-- Employee 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card team-card">
+          <img src="https://www.shutterstock.com/image-photo/smiling-small-beauty-salon-owner-600nw-2059364630.jpg" alt="Employee 1">
+          <div class="team-info">
+            <h4>Arati Sharma</h4>
+            <p>Owner</p>
+            <div class="social-icons">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employee 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card team-card">
+          <img src="https://www.shutterstock.com/image-photo/portrait-female-stylist-business-owner-600nw-1866584908.jpg" alt="Employee 2">
+          <div class="team-info">
+            <h4>Neha Verma</h4>
+            <p>Makeup Artist</p>
+            <div class="social-icons">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employee 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card team-card">
+          <img src="https://media.gettyimages.com/id/1806127775/photo/portrait-of-female-hairdresser-at-the-salon-holding-hairdressing-scissor.jpg?s=612x612&w=gi&k=20&c=9pPdq-8pgkuBGbfWDKkSUboh1OyJ2B-fB17xhsE3c5s=" alt="Employee 3">
+          <div class="team-info">
+            <h4>Pooja Singh</h4>
+            <p>Skin Care Specialist</p>
+            <div class="social-icons">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-telephone"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employee 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card team-card">
+          <img src="https://t3.ftcdn.net/jpg/01/65/66/42/360_F_165664257_96zfXVL5T4KD5FLVKZL8h5jsTB4794R8.jpg" alt="Employee 4">
+          <div class="team-info">
+            <h4>Anjali Mehta</h4>
+            <p>Mehandi Specialist</p>
+            <div class="social-icons">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employee 5 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card team-card">
+          <img src="https://media.istockphoto.com/id/681334276/photo/makeup-artist-hairstylist-and-model-in-beauty-studio.jpg?s=612x612&w=0&k=20&c=-LI8E480KUHz7TG4yqNXcDRkR-9Ci3maH9GP5xbx-1g=" alt="Employee 5">
+          <div class="team-info">
+            <h4>Ritika Desai</h4>
+            <p>Hair style stylist</p>
+            <div class="social-icons">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employee 6 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card team-card">
+          <img src="https://content.jdmagicbox.com/v2/comp/kolkata/x9/033pxx33.xx33.190206153856.j3x9/catalogue/falak-naaz-salon-barrackpore-kolkata-unisex-beauty-parlours-a1sktaskb1.jpg" alt="Employee 6">
+          <div class="team-info">
+            <h4>Pooja Singh</h4>
+            <p>Hair Stylist</p>
+            <div class="social-icons">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-telephone"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--geallry start-->
+
+<section id="gallery" class="gallery-section">
+  <section id="rotating-section"> 
+    <div class="gallery">
+
+      <!-- 🩷 Row 1 -->
+      <div class="row">
+        <img src=" 10.jpg" alt="1">
+        <img src=" 20.jpg" alt="2">
+        <img src=" 16.jpg" alt="3">
+        <img src=" 30.jpg" alt="4">
+        <img src=" 50.jpg" alt="5">
+      </div>
+
+      <!-- 🩷 Row 2 -->
+      <div class="row">
+        <img src=" 60.jpg" alt="6">
+        <img src=" 70.jpg" alt="7">
+        <img src=" 80.jpg" alt="8">
+        <img src=" 90.jpg" alt="9">
+      </div>
+
+      <!-- 🩷 Row 3 -->
+      <div class="row">
+        <img src="B.jpg " alt="10">
+        <img src=" c.jpg " alt="11">
+        <img src="28.png" alt="12">
+      </div>
+
+    </div>
+  </section>
+  </section>
+
+</body>
+<!--geallry end-->
+
+ <!-- 🌸 BEAUTY PARLOUR FOOTER START -->
+<section id="contact" class="contact-section" style="margin:0; padding:0;">
+  <footer style="background: linear-gradient(135deg, #f7b2c4, #d86b8a); color: rgb(6, 3, 6); padding:50px 0 20px; font-family:'popine', sans-serif; width:100%; margin:0;"">
+    <div class="container text-center text-md-start">
+      <div class="row justify-content-center">
+
+        <!-- 💕 About Section -->
+        <div class="col-md-4 mb-4">
+          <h4 style="font-weight:700;">Arvi Glow and Shine</h4>
+          <p style="color:black;">
+            Where beauty meets elegance. From bridal makeovers to luxury skincare and hairstyles, 
+            we bring out your inner glow with care and creativity.
+          </p>
+          <img src="https://img.freepik.com/premium-vector/letter-beauty-salon-logo-design_1024563-1.jpg" alt="Logo" width="100" height="100" style="margin-top:10px; border-radius:10px;">
+        </div>
+
+        <!-- 🌸 Quick Links + Contact Combined -->
+        <div class="col-md-6 mb-4 d-flex justify-content-between flex-wrap">
+
+          <!-- Quick Links -->
+          <div style="min-width:180px;">
+            <h5 style="font-weight:600;">Quick Links</h5>
+            <ul class="list-unstyled" style="line-height:2;">
+              <li><a href="#about" class="text-decoration-none text-white">About Us</a></li>
+              <li><a href="#services" class="text-decoration-none text-white">Our Services</a></li>
+              <li><a href="#product" class="text-decoration-none text-white">Product</a></li>
+              <li><a href="#employees" class="text-decoration-none text-white">Employees</a></li>
+              <li><a href="#gallery" class="text-decoration-none text-white">Gallery</a></li>
+              <li><a href="#contact" class="text-decoration-none text-white">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Us -->
+          <div style="min-width:200px;">
+            <h5 style="font-weight:600;">Contact Us</h5>
+            <p><i class="bi bi-geo-alt-fill me-2"></i> 123 Beauty Street, Pune, India</p>
+            <p><i class="bi bi-telephone-fill me-2"></i> +91 63551 35742</p>
+            <p><i class="bi bi-envelope-fill me-2"></i> arvi0837@gamil.com</p>
+            <div>
+              <a href="#" class="me-3 text-white"><i class="bi bi-facebook fs-4"></i></a>
+              <a href="#" class="me-3 text-white"><i class="bi bi-instagram fs-4"></i></a>
+              <a href="#" class="me-3 text-white"><i class="bi bi-whatsapp fs-4"></i></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <hr style="border-color:#f8cbd8;">
+    <p class="text-center mt-3" style="color:#0d0a0a;">
+      Arvi Glow And Shine | Designed with 💖 by Arati
+    </p>
+  </footer>
+</section>
+<!-- 🌸 BEAUTY PARLOUR FOOTER END -->
+
+    <!-- Bootstrap JS-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
